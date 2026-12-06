@@ -1,0 +1,7 @@
+{
+  "name": "mlrsUSDC",
+  "description": "Resu middle tranche shares — USDC pool (Project Ø lending yield)",
+  "image": "https://raw.githubusercontent.com/resufi/resu-token-meta/refs/heads/main/resu-jetton-icon.png",
+  "symbol": "mlrsUSDC",
+  "decimals": 6
+}
