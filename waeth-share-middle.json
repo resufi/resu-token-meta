@@ -1,0 +1,7 @@
+{
+  "name": "mlwaETH",
+  "description": "Resu waETH Middle tranche — buffered note share (Aave V3 wrapped WETH on Base and Arbitrum)",
+  "image": "https://raw.githubusercontent.com/resufi/resu-token-meta/refs/heads/main/white-resu-token-meta.jpg",
+  "symbol": "mlwaETH",
+  "decimals": 18
+}
